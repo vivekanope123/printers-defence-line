@@ -15,7 +15,7 @@ RUNNERS_UP = {
     'I jam only when the deadline can hear me, which is a gift, not a fault.': (4, 4, 3, 4, 5),
 }
 
-WINNER = 'You fed me a crumpled sheet, three staples and pure optimism, then acted surprised when I needed a moment to compose myself.'
+WINNER = 'You fed me a crumpled sheet, three staples and pure optimism, then acted shocked when I needed a moment to compose myself.'
 
 
 def main():
